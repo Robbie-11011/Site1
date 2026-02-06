@@ -3,6 +3,7 @@ import MovieCard from "../components/MovieCard";
 import { useState } from "react";
 import "../css/Home.css";
 
+// The home page for the site
 function Home() {
   const [searchQuery, setSearchQuery] = useState("");
 
